@@ -1,0 +1,10 @@
+../q/q_sat_unsigned.v
+../common/delay_line.v
+./viterbi_trellis.v
+./viterbi_bmu.v
+./viterbi_mp_step.v
+./viterbi_mp_merge.v
+./viterbi_mp_lookahead.v
+./viterbi_acsu.v
+./viterbi_regexch.v
+./viterbi_decoder.v
