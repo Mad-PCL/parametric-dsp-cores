@@ -9,7 +9,7 @@ parameter `LANES`, and a data-width parameter `WIDTH`.
 
 The supported cores and their size parameters are:
 
-| Core | Size arameters | Description | 
+| Core | Size parameters | Description | 
 |---|---|---|
 | `fir` | `TAPS` | FIR filter length |
 | `iir` | `N` | IIR filter order |
