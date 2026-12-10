@@ -7,14 +7,16 @@ configuration, compatible with any synthesis or simulation tool.
 Each core is defined by a size parameter, a pipelining parameter `M`, a parallelism 
 parameter `LANES`, and a data-width parameter `WIDTH`.
 
-| Core | Size | Pipelining (`M`) | Parallelism (`LANES`) |
-|---|---|---|---|
-| `fir` FIR filter | `TAPS` | output registers | samples per cycle |
-| `iir` IIR filter | `N` (filter order) | output registers, with look-ahead | samples per cycle |
-| `fft` FFT | `N` (points) | registers after each stage | samples per cycle |
-| `lms` LMS adaptive filter | `TAPS` | adaptation delay in cycles | samples per cycle |
-| `viterbi` Viterbi decoder | `CODE_K` (constraint length) | registers in the look-ahead tree | symbols per cycle |
-| `vq_ts` tree vector quantizer | `VEC_DIM`, `CB_SIZE`, `BRANCH` | registers after each distance calculation | codewords per cycle |
+The supported cores and their size parameters are:
+
+| Core | Size arameters | Description | 
+|---|---|---|
+| `fir` | `TAPS` | FIR filter length |
+| `iir` | `N` | IIR filter order |
+| `fft` | `N` | FFT size (number of points) |
+| `lms` | `TAPS` | MS adaptive filter length |
+| `viterbi` | `CODE_K` | Convolutional code constraint length |
+| `vq_ts` | `VEC_DIM`, `CB_SIZE`, `BRANCH` | Vector dimension, codebook size, and branching factor of the tree vector quantizer |
 
 [docs/cores.md](docs/cores.md) documents all parameters, their legal values, the ports, latency, and limitations of each core.
 
