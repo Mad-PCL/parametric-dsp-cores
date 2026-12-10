@@ -25,9 +25,9 @@ The supported cores and their size parameters are:
 Requires Python 3.10 or newer.
 
 ```bash
-python3 scripts/generate.py --list                       # cores, parameters, defaults
+python3 scripts/generate.py --list                       # List cores, parameters, and defaults
 python3 scripts/generate.py fir TAPS=32 LANES=4 M=2 -o fir.v
-python3 scripts/generate.py fir TAPS=32 --coeffs h.txt   # custom coefficients
+python3 scripts/generate.py fir TAPS=32 --coeffs h.txt   # Use custom coefficients
 python3 scripts/generate.py fft N=64 LANES=4 M=1
 ```
 
