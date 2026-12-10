@@ -1,4 +1,4 @@
-# dspgen
+# DSP Core Generator
 
 Parametric DSP cores implemented in Verilog-2005. A generator produces a single Verilog file for each parameter 
 configuration, compatible with any synthesis or simulation tool.
