@@ -14,7 +14,7 @@ The supported cores and their size parameters are:
 | `fir` | `TAPS` | FIR filter length |
 | `iir` | `N` | IIR filter order |
 | `fft` | `N` | FFT size (number of points) |
-| `lms` | `TAPS` | MS adaptive filter length |
+| `lms` | `TAPS` | LMS adaptive filter length |
 | `viterbi` | `CODE_K` | Convolutional code constraint length |
 | `vq_ts` | `VEC_DIM`, `CB_SIZE`, `BRANCH` | Vector dimension, codebook size, and branching factor of the tree vector quantizer |
 
